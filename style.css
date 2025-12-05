@@ -17,7 +17,7 @@
   gap: 20PX;
 }
 .Header{
-    background-color: rgb(117, 12, 245);
+    background-color: rgba(23, 9, 219, 0.932);
     grid-area: header;
     height:100%;
     text-align: center;
@@ -26,7 +26,7 @@
       
 }
 .Sidebar{
-    background-color: rgb(89, 246, 246);
+    background-color: rgb(6, 255, 255);
     grid-area: sidebar;
    height:100%;
     text-align: center;
@@ -34,7 +34,7 @@
      font-size: xx-large;
 }
 .Content1{
-    background-color: rgb(76, 76, 231);
+    background-color: rgb(131, 24, 163);
     grid-area: content1;
    height:100%;
     text-align: center;
@@ -42,7 +42,7 @@
      font-size: xx-large;
 }
 .Content2{
-    background-color: rgb(76, 76, 231);
+    background-color: rgb(57, 0, 131);
     grid-area: content2;
    height:100%;
     text-align: center;
@@ -59,7 +59,7 @@
 
 }
 .Footer{
-    background-color:  rgb(117, 12, 245);
+    background-color:  rgb(55, 12, 245);
     grid-area: footer;
     height:100%;
     text-align: center;
